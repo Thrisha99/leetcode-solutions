@@ -41,7 +41,9 @@
  * O(1)
  * (excluding the output list)
  */
-
+import java.util.ArrayList;
+import  java.util.Arrays;
+import java.util.List;
 class Solution {
 
     public List<List<Integer>> threeSum(int[] nums) {
