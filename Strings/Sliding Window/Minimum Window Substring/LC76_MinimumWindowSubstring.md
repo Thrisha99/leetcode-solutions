@@ -1963,7 +1963,7 @@ N = 0 - 1 = -1
 
 `1 == 0` → FALSE
 
-Current window: `"ODEBANC"`
+Current window: `"ODEBAN"`
 
 ## Iteration 13 – right = 12
 
