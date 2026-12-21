@@ -35,6 +35,7 @@
  * Space Complexity:
  * O(1)
  */
+//using fixed size sliding window
 
 class Solution {
 
@@ -62,7 +63,39 @@ class Solution {
             }
 
         }
+        //other way to avoid using arr[i-k] is to use two pointers gives same result
+        // int l=0;
+        // for(int i=k;i<arr.length;i++){
+        //     sum+=arr[i];
+        //     sum-=arr[l];
+        //     l++;
+        //     if(sum>=k*threshold){
+        //         count++;
+        //     }
+        // }
 
         return count;
     }
+
+
+// Another approach using sliding window with two pointers
+
+    public int numOfSubarras(int[] arr, int k, int threshold) {
+        int c=0;
+        int l=0;
+        int sum=0;
+        for(int i=0;i<arr.length;i++){
+            sum+=arr[i];
+            if(i-l+1 == k){
+                if(sum>=k*threshold){//or(sum/k >= threshold)
+                    c++;
+                }
+                sum-=arr[l];
+                l++;
+            }
+        }
+        return c;
+    }
 }
+//for checking the threshold we can use both ways :
+      //   sum/k >= threshold ==> sum >= k* threshold
