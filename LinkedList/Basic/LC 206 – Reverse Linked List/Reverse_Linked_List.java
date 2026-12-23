@@ -111,7 +111,7 @@ JAVA IMPLEMENTATION - ITERATIVE
 
 class Solution {
     // Definition for singly-linked list
-class ListNode {
+    class ListNode {
     int val;
     ListNode next;
 
