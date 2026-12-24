@@ -186,21 +186,13 @@ JAVA IMPLEMENTATION - APPROACH 1 (OPTIMAL)
 
 class Solution {
     class ListNode {
-    int val;
-    ListNode next;
-
-    ListNode() {}
-
-    ListNode(int val) {
-        this.val = val;
-        this.next = null;
-    }
-
-    ListNode(int val, ListNode next) {
-        this.val = val;
-        this.next = next;
-    }
-}
+     int val;
+     ListNode next;
+     ListNode(int x) {
+         val = x;
+         next = null;
+     }
+ }
 
     public boolean hasCycle(ListNode head) {
 
